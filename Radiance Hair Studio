@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiance Hair Studio</title>
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    body { background: #fafafa; color: #333; line-height: 1.6; }
+
+    /* Hero Section */
+    header {
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1500839941678-aae14dbfae9f?auto=format&fit=crop&w=1500&q=80') no-repeat center/cover;
+      height: 100vh;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    header::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.4); /* dark overlay */
+    }
+    header h1, header p, header a {
+      position: relative; /* keeps text above overlay */
+      z-index: 1;
+    }
+    header h1 { font-size: 3rem; text-shadow: 2px 2px 6px rgba(0,0,0,0.6); }
+    header p { margin-top: 1rem; font-size: 1.3rem; }
+    header a {
+      margin-top: 2rem;
+      padding: 0.8rem 2rem;
+      background: #e67e22;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+    header a:hover { background: #cf6d17; }
+
+    /* Navigation */
+    nav {
+      position: sticky; top: 0;
+      background: #333; z-index: 10;
+      display: flex; justify-content: center;
+    }
+    nav a {
+      color: white; text-decoration: none;
+      padding: 1rem; display: block;
+      transition: 0.3s;
+    }
+    nav a:hover { background: #e67e22; }
+
+    section {
+      padding: 4rem 1rem; max-width: 1000px; margin: auto;
+    }
+    section h2 {
+      text-align: center; color: #e67e22; margin-bottom: 2rem;
+    }
+
+    /* Services */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 1.5rem;
+    }
+    .service {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+      gap: 10px;
+    }
+    .gallery img {
+      width: 100%; border-radius: 8px;
+      height: 200px; object-fit: cover;
+    }
+
+    /* Booking Form */
+    form {
+      background: white;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 0.8rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    form button {
+      padding: 0.8rem 2rem;
+      background: #e67e22;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    form button:hover { background: #cf6d17; }
+
+    footer {
+      text-align: center;
+      background: #333; color: white;
+      padding: 2rem 1rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero -->
+  <header id="home">
+    <h1>Radiance Hair Studio</h1>
+    <p>Where style meets confidence</p>
+    <a href="#booking">Book Now</a>
+  </header>
+
+  <!-- Nav -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Booking</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Radiance Hair Studio is a modern salon dedicated to creating beautiful styles that suit your personality. Our team of expert stylists is passionate about helping you look and feel your best, whether it's for a casual day out or a big event.</p>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service">
+        <h3>Haircuts</h3>
+        <p>Custom cuts designed to fit your style and face shape.</p>
+      </div>
+      <div class="service">
+        <h3>Coloring</h3>
+        <p>Vibrant shades, highlights, and balayage to refresh your look.</p>
+      </div>
+      <div class="service">
+        <h3>Styling</h3>
+        <p>Perfect styles for weddings, parties, and everyday glam.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80" alt="Style 1">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="Style 2">
+      <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80" alt="Style 3">
+      <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="Style 4">
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="booking">
+    <h2>Book an Appointment</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <input type="text" name="date" placeholder="Preferred Date" required>
+      <textarea name="message" placeholder="Additional Notes" rows="4"></textarea>
+      <button type="submit">Send Request</button>
+    </form>
+    <p id="formMsg" style="text-align:center; margin-top:1rem; color:green;"></p>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 456 Main Road, Cape Town</p>
+    <p>📞 (021) 123-4567</p>
+    <p>✉️ info@radiancehairstudio.com</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Radiance Hair Studio | Designed for demo purposes</p>
+  </footer>
+
+  <script>
+    function submitForm(e){
+      e.preventDefault();
+      document.getElementById("formMsg").innerText = "Thank you! Your booking request has been received.";
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
